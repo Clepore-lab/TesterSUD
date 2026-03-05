@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pong Game</title>
+    <style>
+        canvas {
+            background: black;
+            display: block;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            color: white;
+            text-align: center;
+        }
+        #scoreboard {
+            color: white;
+            text-align: center;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pong Game</h1>
+    <div id="scoreboard">
+        <span id="player1-score">0</span> - <span id="player2-score">0</span>
+    </div>
+    <canvas id="pongCanvas" width="800" height="400"></canvas>
+    <script>
+        const canvas = document.getElementById('pongCanvas');
+        const context = canvas.getContext('2d');
+
+        let player1Score = 0;
+        let player2Score = 0;
+
+        // Game Loop
+        function draw() {
+            // Drawing logic here
+        }
+
+        setInterval(draw, 1000 / 60); // 60 FPS
+    </script>
+</body>
+</html>
